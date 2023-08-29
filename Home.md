@@ -1,1 +1,1 @@
-Welcome to the P7-2-SIT-INF2001 wiki!
+Welcome to the Group P7-2 INF2001 SIT Module wiki!
