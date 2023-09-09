@@ -9,3 +9,5 @@
 <li> QA Engineer: Wee Ming (@Wee-Ming)</li>
 <li> UI/UX Designer:  Eric Koh (@erickmh859)</li>
 </ul>
+
+<h2><b> Team Charter: </b></h2>
