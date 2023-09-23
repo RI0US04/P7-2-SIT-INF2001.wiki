@@ -11,4 +11,4 @@
 </ul>
 
 <h2><b> Team Charter</b></h2>
-<a href="https://docs.google.com/document/d/1NJvbO0Uhzx7bDAxdbICK7KpyXWVVKbMr/edit?usp=sharing&ouid=102862099883493852307&rtpof=true&sd=true">Project Team Charter</a>
+<!--a href="https://docs.google.com/document/d/1NJvbO0Uhzx7bDAxdbICK7KpyXWVVKbMr/edit?usp=sharing&ouid=102862099883493852307&rtpof=true&sd=true">Project Team Charter</a-->
